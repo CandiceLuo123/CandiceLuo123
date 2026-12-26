@@ -8,9 +8,9 @@
 <div align="center">
   <a href="https://candiceluo123.github.io/"><img src="assets/btn-blog.svg" alt="有余 · 个人志" height="44"></a>
   &nbsp;
-  <a href="#works"><img src="assets/btn-works.svg" alt="精选作品" height="44"></a>
+  <a href="#user-content-works"><img src="assets/btn-works.svg" alt="精选作品" height="44"></a>
   &nbsp;
-  <a href="#writing"><img src="assets/btn-writing.svg" alt="最近写下" height="44"></a>
+  <a href="#user-content-writing"><img src="assets/btn-writing.svg" alt="最近写下" height="44"></a>
   &nbsp;
   <a href="mailto:2727822993@qq.com"><img src="assets/btn-mail.svg" alt="写封信" height="44"></a>
 </div>
