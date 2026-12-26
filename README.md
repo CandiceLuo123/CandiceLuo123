@@ -8,9 +8,9 @@
 <div align="center">
   <a href="https://candiceluo123.github.io/"><img src="assets/btn-blog.svg" alt="有余 · 个人志" height="44"></a>
   &nbsp;
-  <a href="#03--精选作品-selected-works"><img src="assets/btn-works.svg" alt="精选作品" height="44"></a>
+  <a href="#works"><img src="assets/btn-works.svg" alt="精选作品" height="44"></a>
   &nbsp;
-  <a href="#04--最近写下-recent-writing"><img src="assets/btn-writing.svg" alt="最近写下" height="44"></a>
+  <a href="#writing"><img src="assets/btn-writing.svg" alt="最近写下" height="44"></a>
   &nbsp;
   <a href="mailto:2727822993@qq.com"><img src="assets/btn-mail.svg" alt="写封信" height="44"></a>
 </div>
@@ -38,6 +38,8 @@
 
 <p align="center"><sub>最近的日子 · 来自个人志的 <a href="https://candiceluo123.github.io/about/">NOW · 此刻</a></sub></p>
 
+<a name="works"></a>
+
 ## 03 · 精选作品 Selected Works
 
 <div align="center">
@@ -58,6 +60,8 @@
 - **机器学习项目集**（[ML_Project](https://github.com/CandiceLuo123/ML_Project)）—— 三套从数据清洗到模型评估的完整练习：电信客户流失、葡萄酒质量分类与二手车价格预测，覆盖不平衡分类、特征选择与 Stacking 集成。
 
 更多作品与尝试（灵渊纪、Jev 聊天决策助手、DSH 桌面宠物、数学建模技能……），都收在 [**有余 · 作品集**](https://candiceluo123.github.io/projects/) 里。
+
+<a name="writing"></a>
 
 ## 04 · 最近写下 Recent Writing
 
