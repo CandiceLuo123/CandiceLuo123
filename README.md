@@ -38,7 +38,7 @@
 
 <p align="center"><sub>最近的日子 · 来自个人志的 <a href="https://candiceluo123.github.io/about/">NOW · 此刻</a></sub></p>
 
-<a name="works"></a>
+<a id="works"></a>
 
 ## 03 · 精选作品 Selected Works
 
@@ -61,7 +61,7 @@
 
 更多作品与尝试（灵渊纪、Jev 聊天决策助手、DSH 桌面宠物、数学建模技能……），都收在 [**有余 · 作品集**](https://candiceluo123.github.io/projects/) 里。
 
-<a name="writing"></a>
+<a id="writing"></a>
 
 ## 04 · 最近写下 Recent Writing
 
