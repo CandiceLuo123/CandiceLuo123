@@ -1,0 +1,30 @@
+{
+  "fraunces": {
+    "file": "fraunces.woff2",
+    "family": "Fraunces",
+    "style": "normal",
+    "weight": "300 900",
+    "bytes": 8388
+  },
+  "jetbrains-mono": {
+    "file": "jetbrains-mono.woff2",
+    "family": "JetBrains Mono",
+    "style": "normal",
+    "weight": "100 800",
+    "bytes": 13612
+  },
+  "noto-serif-sc-700": {
+    "file": "noto-serif-sc-700.woff2",
+    "family": "Noto Serif SC",
+    "style": "normal",
+    "weight": "700",
+    "bytes": 5820
+  },
+  "noto-serif-sc-500": {
+    "file": "noto-serif-sc-500.woff2",
+    "family": "Noto Serif SC",
+    "style": "normal",
+    "weight": "500",
+    "bytes": 5032
+  }
+}
