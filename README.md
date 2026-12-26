@@ -18,15 +18,6 @@
   <a href="https://github.com/CandiceLuo123"><img src="https://img.shields.io/badge/GitHub-CandiceLuo123-1C1A17?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
-## 关于我
-
-我是 **CandiceLuo**，专注把模型能力做成真正能用的系统：做过大模型驱动的多专家电商客服 Agent，也用 Astro 与原生 CSS 搭过自己的博客。一边用 Python / FastAPI 写后端与评测，一边用 TypeScript 把界面和交互做出来；习惯先看数据、再下结论。
-
-- **方向**：AI Agent 应用 · 后端工程 · 数据分析
-- **升学**：2028 年研究生入学（控制工程 / 计算机方向）
-- **现在**：打磨多专家客服 Agent「小铺智答」，同步准备升学与英语
-- **格言**：Keep going, keep growing.
-
 ## 技术栈
 
 <p align="center">
