@@ -9,77 +9,77 @@ from svgkit import ASSETS, ROOT, esc, font_face, screenshot_html
 
 PAL = {
     "light": dict(
-        bg_top="#ffffff",
-        bg_bottom="#f1f5f9",
-        border="#e2e8f0",
-        dot="#0f172a",
-        dot_op=".07",
-        glow="#2563eb",
+        bg_top="#fbf8f3",
+        bg_bottom="#f3eee4",
+        border="#1c1a1740",
+        dot="#1c1a17",
+        dot_op=".10",
+        glow="#d9572b",
         glow_op=".10",
-        ink="#0f172a",
-        body="#475569",
-        muted="#64748b",
-        accent="#2563eb",
-        accent2="#d97706",
-        term_bg="#0f172a",
-        term_border="#1e293b",
-        term_bar="#111c34",
-        term_text="#e2e8f0",
-        term_muted="#94a3b8",
-        term_prompt="#60a5fa",
-        term_key="#fbbf24",
-        term_ok="#34d399",
+        ink="#1c1a17",
+        body="#423c34",
+        muted="#756d61",
+        accent="#d9572b",
+        accent2="#223f35",
+        term_bg="#1c1a17",
+        term_border="#423c34",
+        term_bar="#2a2520",
+        term_text="#f3eee4",
+        term_muted="#a1988a",
+        term_prompt="#f08a5d",
+        term_key="#dfa64a",
+        term_ok="#7fb39a",
         chips=[
-            ("Python", "#eff6ff", "#bfdbfe", "#1d4ed8"),
-            ("TypeScript", "#eff6ff", "#bfdbfe", "#1d4ed8"),
-            ("FastAPI", "#f0fdfa", "#99f6e4", "#0f766e"),
-            ("Astro", "#fffbeb", "#fde68a", "#b45309"),
-            ("AI Agent", "#fffbeb", "#fde68a", "#b45309"),
+            ("Python", "#f6e2d5", "#e9966f", "#b9421d"),
+            ("TypeScript", "#f6e2d5", "#e9966f", "#b9421d"),
+            ("FastAPI", "#dfe7e1", "#8fb5a2", "#223f35"),
+            ("Astro", "#f6ecd6", "#dfa64a", "#8a6113"),
+            ("AI Agent", "#f6ecd6", "#dfa64a", "#8a6113"),
         ],
     ),
     "dark": dict(
-        bg_top="#0f172a",
-        bg_bottom="#0b1220",
-        border="#1e293b",
-        dot="#e2e8f0",
-        dot_op=".05",
-        glow="#3b82f6",
-        glow_op=".16",
-        ink="#f1f5f9",
-        body="#cbd5e1",
-        muted="#94a3b8",
-        accent="#60a5fa",
-        accent2="#fbbf24",
-        term_bg="#020617",
-        term_border="#1e293b",
-        term_bar="#0b1526",
-        term_text="#e2e8f0",
-        term_muted="#94a3b8",
-        term_prompt="#60a5fa",
-        term_key="#fbbf24",
-        term_ok="#34d399",
+        bg_top="#1b1a17",
+        bg_bottom="#141412",
+        border="#efe8da26",
+        dot="#efe8da",
+        dot_op=".08",
+        glow="#e2673c",
+        glow_op=".14",
+        ink="#efe8da",
+        body="#d2cabc",
+        muted="#9c9383",
+        accent="#e2673c",
+        accent2="#dfa64a",
+        term_bg="#141412",
+        term_border="#efe8da26",
+        term_bar="#22201c",
+        term_text="#efe8da",
+        term_muted="#9c9383",
+        term_prompt="#f08a5d",
+        term_key="#dfa64a",
+        term_ok="#7fb39a",
         chips=[
-            ("Python", "#172554", "#1e40af", "#93c5fd"),
-            ("TypeScript", "#172554", "#1e40af", "#93c5fd"),
-            ("FastAPI", "#042f2e", "#115e59", "#5eead4"),
-            ("Astro", "#451a03", "#78350f", "#fcd34d"),
-            ("AI Agent", "#451a03", "#78350f", "#fcd34d"),
+            ("Python", "#4b2c20", "#7d3c25", "#f08a5d"),
+            ("TypeScript", "#4b2c20", "#7d3c25", "#f08a5d"),
+            ("FastAPI", "#1f332c", "#5b8f7c", "#a6d3bd"),
+            ("Astro", "#463718", "#dfa64a", "#f3cd83"),
+            ("AI Agent", "#463718", "#dfa64a", "#f3cd83"),
         ],
     ),
 }
 
-NAME = "Chen Ranluo"
-KICKER = "STATISTICS UNDERGRADUATE · SHANTOU UNIVERSITY"
+NAME = "CandiceLuo"
+KICKER = "AI AGENT · BACKEND · DATA"
 TAGLINE_A = "Building "
 TAGLINE_B = "AI agents"
 TAGLINE_C = " & "
 TAGLINE_D = "backend systems"
 TAGLINE_E = "."
 HANDLE = "github.com/CandiceLuo123"
-TERM_TITLE = "ranluo@github: ~"
+TERM_TITLE = "candiceluo@github: ~"
 TERM_LINES = [
     ("prompt", "whoami"),
-    ("out", "statistics undergrad · builder"),
+    ("out", "candiceluo · builder"),
     ("prompt", "cat focus.txt"),
     ("key", "ai-agents · backend · data"),
     ("prompt", "echo $MOTTO"),
@@ -169,8 +169,8 @@ def build(variant: str) -> str:
 
     term = terminal(c, 722, 44, 414, 212)
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Chen Ranluo — Statistics undergraduate at Shantou University, building AI agents and backend systems.">
-<title>Chen Ranluo · Statistics Undergraduate · AI Agents &amp; Backend</title>
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="CandiceLuo — building AI agents and backend systems.">
+<title>CandiceLuo · AI Agents &amp; Backend</title>
 <defs>
   <style><![CDATA[{style}]]></style>
   <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">

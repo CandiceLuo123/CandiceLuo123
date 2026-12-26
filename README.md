@@ -1,29 +1,26 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Chen Ranluo — Statistics Undergraduate · Building AI agents & backend systems" width="100%">
+    <img src="assets/banner-light.svg" alt="CandiceLuo — Building AI agents & backend systems" width="100%">
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=60A5FA&center=true&vCenter=true&width=620&height=44&lines=Statistics+undergraduate+at+Shantou+University;Building+AI+agents+%26+backend+systems;Python+%C2%B7+FastAPI+%C2%B7+TypeScript+%C2%B7+Astro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=2563EB&center=true&vCenter=true&width=620&height=44&lines=Statistics+undergraduate+at+Shantou+University;Building+AI+agents+%26+backend+systems;Python+%C2%B7+FastAPI+%C2%B7+TypeScript+%C2%B7+Astro" alt="Statistics undergraduate at Shantou University · Building AI agents & backend systems · Python · FastAPI · TypeScript · Astro">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=E2673C&center=true&vCenter=true&width=620&height=44&lines=Building+AI+agents+%26+backend+systems;Python+%C2%B7+FastAPI+%C2%B7+TypeScript+%C2%B7+Astro;Turning+ideas+into+working+products">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=D9572B&center=true&vCenter=true&width=620&height=44&lines=Building+AI+agents+%26+backend+systems;Python+%C2%B7+FastAPI+%C2%B7+TypeScript+%C2%B7+Astro;Turning+ideas+into+working+products" alt="Building AI agents & backend systems · Python · FastAPI · TypeScript · Astro · Turning ideas into working products">
   </picture>
 </div>
 
 <p align="center">
-  <a href="https://candiceluo123.github.io/"><img src="https://img.shields.io/badge/Blog-candiceluo123.github.io-2563EB?style=flat-square&logo=astro&logoColor=white" alt="Blog"></a>
-  <a href="mailto:2727822993@qq.com"><img src="https://img.shields.io/badge/Email-2727822993@qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/CandiceLuo123"><img src="https://img.shields.io/badge/GitHub-CandiceLuo123-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/Location-Shantou%2C%20China-0D9488?style=flat-square&logo=googlemaps&logoColor=white" alt="Shantou, China">
+  <a href="https://candiceluo123.github.io/"><img src="https://img.shields.io/badge/Blog-candiceluo123.github.io-D9572B?style=flat-square&logo=astro&logoColor=white" alt="Blog"></a>
+  <a href="mailto:2727822993@qq.com"><img src="https://img.shields.io/badge/Email-2727822993@qq.com-223F35?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/CandiceLuo123"><img src="https://img.shields.io/badge/GitHub-CandiceLuo123-1C1A17?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ## 关于我
 
-我是 **Chen Ranluo**，汕头大学统计学专业本科生（2024 – 2028）。
-
-我关注的是把模型能力做成真正能用的系统：做过大模型驱动的多专家电商客服 Agent，也用 Astro 与原生 CSS 搭过自己的博客。一边用 Python / FastAPI 写后端与评测，一边用 TypeScript 把界面和交互做出来；统计学训练让我习惯先看数据、再下结论。
+我是 **CandiceLuo**，专注把模型能力做成真正能用的系统：做过大模型驱动的多专家电商客服 Agent，也用 Astro 与原生 CSS 搭过自己的博客。一边用 Python / FastAPI 写后端与评测，一边用 TypeScript 把界面和交互做出来；习惯先看数据、再下结论。
 
 - **方向**：AI Agent 应用 · 后端工程 · 数据分析
 - **升学**：2028 年研究生入学（控制工程 / 计算机方向）
@@ -37,11 +34,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20Agent-2563EB?style=flat-square" alt="AI Agent">
-  <img src="https://img.shields.io/badge/Multi--Agent-0D9488?style=flat-square" alt="Multi-Agent">
-  <img src="https://img.shields.io/badge/RAG-F59E0B?style=flat-square" alt="RAG">
-  <img src="https://img.shields.io/badge/LLM-6366F1?style=flat-square" alt="LLM">
-  <img src="https://img.shields.io/badge/GLM-0F172A?style=flat-square" alt="GLM">
+  <img src="https://img.shields.io/badge/AI%20Agent-D9572B?style=flat-square" alt="AI Agent">
+  <img src="https://img.shields.io/badge/Multi--Agent-223F35?style=flat-square" alt="Multi-Agent">
+  <img src="https://img.shields.io/badge/RAG-DFA64A?style=flat-square" alt="RAG">
+  <img src="https://img.shields.io/badge/LLM-5B8F7C?style=flat-square" alt="LLM">
+  <img src="https://img.shields.io/badge/GLM-756D61?style=flat-square" alt="GLM">
 </p>
 
 ## GitHub 数据
@@ -53,8 +50,8 @@
   </picture>
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CandiceLuo123&locale=zh&background=0F172A&border=1E293B&stroke=1E293B&ring=60A5FA&fire=FBBF24&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8">
-    <img src="https://streak-stats.demolab.com?user=CandiceLuo123&locale=zh&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=2563EB&fire=F59E0B&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=2563EB&sideLabels=475569&dates=64748B" alt="GitHub 连续贡献记录">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CandiceLuo123&locale=zh&background=1B1A17&border=3A352C&stroke=3A352C&ring=E2673C&fire=DFA64A&currStreakNum=EFE8DA&sideNums=EFE8DA&currStreakLabel=F08A5D&sideLabels=D2CABC&dates=9C9383">
+    <img src="https://streak-stats.demolab.com?user=CandiceLuo123&locale=zh&background=FBF8F3&border=D9CFBF&stroke=D9CFBF&ring=D9572B&fire=DFA64A&currStreakNum=1C1A17&sideNums=1C1A17&currStreakLabel=D9572B&sideLabels=423C34&dates=756D61" alt="GitHub 连续贡献记录">
   </picture>
 </div>
 
@@ -97,6 +94,6 @@
 ---
 
 <div align="center">
-  <p><sub>© 2026 Chen Ranluo · Keep going, keep growing.</sub></p>
-  <img src="https://komarev.com/ghpvc/?username=CandiceLuo123&style=flat-square&color=2563EB&label=Profile%20Views" alt="Profile Views">
+  <p><sub>© 2026 CandiceLuo · Keep going, keep growing.</sub></p>
+  <img src="https://komarev.com/ghpvc/?username=CandiceLuo123&style=flat-square&color=D9572B&label=Profile%20Views" alt="Profile Views">
 </div>
