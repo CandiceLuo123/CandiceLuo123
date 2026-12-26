@@ -1,69 +1,80 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" alt="Ranluo — 在代码与生活之间，留一点有余。" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Chen Ranluo — Statistics Undergraduate · Building AI agents & backend systems" width="100%">
   </picture>
 </div>
-
-<div align="center">
-  <a href="https://candiceluo123.github.io/"><img src="assets/btn-blog.svg" alt="有余 · 个人志" height="44"></a>
-  &nbsp;
-  <a href="#user-content-works"><img src="assets/btn-works.svg" alt="精选作品" height="44"></a>
-  &nbsp;
-  <a href="#user-content-writing"><img src="assets/btn-writing.svg" alt="最近写下" height="44"></a>
-  &nbsp;
-  <a href="mailto:2727822993@qq.com"><img src="assets/btn-mail.svg" alt="写封信" height="44"></a>
-</div>
-
-## 01 · 关于 About
-
-你好，我是 **Ranluo**（Chen Ranluo）—— 一个喜欢在屏幕前琢磨东西的人。写代码，也写字；喜欢把复杂的事讲简单，也喜欢把普通的日子过具体。
-
-平时主要和代码、界面、文字打交道：喜欢前端里那些看得见、摸得着的部分 —— 一行 CSS 让版面舒展开来，一个交互让人会心一笑；也喜欢写东西时，把模糊的念头一点点厘清的过程。工作之外，我把很多时间花在折腾小东西上：互动贺卡、桌面宠物、聊天助手、AI 应用……它们不一定宏大，但每一个都解决了我自己的某个小问题，或者只是单纯地让我觉得好玩。
-
-这个 GitHub 账号是我的自留地，也是个人志 [**「有余 · YOUYU」**](https://candiceluo123.github.io/) 的后院。「有余」取自「游刃有余」，也取自「留有余地」—— 提醒自己把日子留一点空，不必排得太满。
-
-> 在代码与生活之间，留一点余地。慢慢来，比较快。
-
-*I write code and words, and try to leave a little room between them.*
-
-## 02 · 此刻 Now
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
-    <img src="assets/now-light.svg" alt="此刻：正在做——把这个博客慢慢写满；正在学——如何把想法做成产品；正在读——《设计中的设计》" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=60A5FA&center=true&vCenter=true&width=620&height=44&lines=Statistics+undergraduate+at+Shantou+University;Building+AI+agents+%26+backend+systems;Python+%C2%B7+FastAPI+%C2%B7+TypeScript+%C2%B7+Astro">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=2563EB&center=true&vCenter=true&width=620&height=44&lines=Statistics+undergraduate+at+Shantou+University;Building+AI+agents+%26+backend+systems;Python+%C2%B7+FastAPI+%C2%B7+TypeScript+%C2%B7+Astro" alt="Statistics undergraduate at Shantou University · Building AI agents & backend systems · Python · FastAPI · TypeScript · Astro">
   </picture>
 </div>
 
-<p align="center"><sub>最近的日子 · 来自个人志的 <a href="https://candiceluo123.github.io/about/">NOW · 此刻</a></sub></p>
+<p align="center">
+  <a href="https://candiceluo123.github.io/"><img src="https://img.shields.io/badge/Blog-candiceluo123.github.io-2563EB?style=flat-square&logo=astro&logoColor=white" alt="Blog"></a>
+  <a href="mailto:2727822993@qq.com"><img src="https://img.shields.io/badge/Email-2727822993@qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/CandiceLuo123"><img src="https://img.shields.io/badge/GitHub-CandiceLuo123-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <img src="https://img.shields.io/badge/Location-Shantou%2C%20China-0D9488?style=flat-square&logo=googlemaps&logoColor=white" alt="Shantou, China">
+</p>
 
-<a id="works"></a>
+## 关于我
 
-## 03 · 精选作品 Selected Works
+我是 **Chen Ranluo**，汕头大学统计学专业本科生（2024 – 2028）。
+
+我关注的是把模型能力做成真正能用的系统：做过大模型驱动的多专家电商客服 Agent，也用 Astro 与原生 CSS 搭过自己的博客。一边用 Python / FastAPI 写后端与评测，一边用 TypeScript 把界面和交互做出来；统计学训练让我习惯先看数据、再下结论。
+
+- **方向**：AI Agent 应用 · 后端工程 · 数据分析
+- **升学**：2028 年研究生入学（控制工程 / 计算机方向）
+- **现在**：打磨多专家客服 Agent「小铺智答」，同步准备升学与英语
+- **格言**：Keep going, keep growing.
+
+## 技术栈
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,astro,fastapi,sqlite,sklearn,pandas,numpy,git,githubactions,vite,linux,nodejs&perline=8" alt="Python · TypeScript · JavaScript · HTML · CSS · Astro · FastAPI · SQLite · scikit-learn · pandas · NumPy · Git · GitHub Actions · Vite · Linux · Node.js">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20Agent-2563EB?style=flat-square" alt="AI Agent">
+  <img src="https://img.shields.io/badge/Multi--Agent-0D9488?style=flat-square" alt="Multi-Agent">
+  <img src="https://img.shields.io/badge/RAG-F59E0B?style=flat-square" alt="RAG">
+  <img src="https://img.shields.io/badge/LLM-6366F1?style=flat-square" alt="LLM">
+  <img src="https://img.shields.io/badge/GLM-0F172A?style=flat-square" alt="GLM">
+</p>
+
+## GitHub 数据
 
 <div align="center">
-  <img src="assets/works-shelf.svg" alt="三本作品封面：有余 · 个人志、雪落平安夜、冬至 · 今夜最长" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <img src="assets/stats-light.svg" alt="GitHub 数据：年度贡献、公开仓库、原创项目、获得 Star、贡献日历与常用语言" width="100%">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CandiceLuo123&locale=zh&background=0F172A&border=1E293B&stroke=1E293B&ring=60A5FA&fire=FBBF24&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8">
+    <img src="https://streak-stats.demolab.com?user=CandiceLuo123&locale=zh&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=2563EB&fire=F59E0B&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=2563EB&sideLabels=475569&dates=64748B" alt="GitHub 连续贡献记录">
+  </picture>
 </div>
 
-- **有余 · YOUYU** —— 一本关于设计、代码与日常的个人志。用 Astro 与原生 CSS 自己排版、自己写字、自己部署，安静地属于自己。  
-  `Astro` `原生 CSS` `静态站点` · [在线访问](https://candiceluo123.github.io/) · [源码](https://github.com/CandiceLuo123/CandiceLuo123.github.io)
-- **雪落平安夜** —— 一份有雪、有音乐、有一封信的纯静态互动贺卡网站。轻轻打开，就能听见冬天落下来的声音。  
-  `互动贺卡` `纯静态` `视觉设计` · [在线体验](https://candiceluo123.github.io/merry-christmas/) · [源码](https://github.com/CandiceLuo123/merry-christmas)
-- **冬至 · 今夜最长** —— 一封有灯、有饭、有歌的冬至问候。用动画、声音与一点点仪式感，把一年里最长的夜，过得暖一点。  
-  `互动叙事` `CSS 动画` `Web Audio` · [在线体验](https://candiceluo123.github.io/dongzhi/) · [源码](https://github.com/CandiceLuo123/dongzhi)
+<p align="center"><sub>数据每周由 <a href="https://github.com/CandiceLuo123/CandiceLuo123/blob/main/.github/workflows/profile.yml">GitHub Actions</a> 自动刷新</sub></p>
 
-**还有一些在折腾的**
+## 精选项目
 
-- **小铺智答 · 电商客服 Agent**（[SmartShop](https://github.com/CandiceLuo123/SmartShop)）—— 智谱 GLM 驱动的多专家电商客服平台：意图路由、七位专家客服与三层记忆协同，配齐商家后台、熔断降级、缓存防护与端到端评测。
-- **草原上奔跑的斑马**（[zebra-running](https://github.com/CandiceLuo123/zebra-running)）—— 一匹斑马在草原上奔跑，旁边一只鹈鹕骑着自行车：纯 SVG + SMIL 手绘动画，没有一行 JavaScript，也没有一行 CSS。[在线观看 ↗](https://candiceluo123.github.io/works/zebra/zebra-running.svg)
-- **机器学习项目集**（[ML_Project](https://github.com/CandiceLuo123/ML_Project)）—— 三套从数据清洗到模型评估的完整练习：电信客户流失、葡萄酒质量分类与二手车价格预测，覆盖不平衡分类、特征选择与 Stacking 集成。
+| 项目 | 简介 | 技术栈 |
+| :--- | :--- | :--- |
+| **[小铺智答 · 电商客服 Agent](https://github.com/CandiceLuo123/SmartShop)** | 智谱 GLM 驱动的多专家电商客服平台：意图路由、7 位专家客服与三层记忆协同，配商家后台、熔断降级、缓存防护与端到端评测 | `Python` `Multi-Agent` `RAG` |
+| **[灵渊纪 · 东方幻想 5V5](https://candiceluo123.github.io/works/lingyuanji/)** | 可玩的 5V5 MOBA Web 原型：6 位原创英雄、三路兵线与野区、AI 队友与对手，从登录选角到开团结算 | `Canvas` `Game` `AI` |
+| **[机器学习项目集](https://github.com/CandiceLuo123/ML_Project)** | 三套从清洗到评估的完整练习：电信客户流失、葡萄酒质量分类、二手车价格预测；覆盖不平衡分类、特征选择与 Stacking 集成 | `Python` `scikit-learn` `pandas` |
+| **[草原上奔跑的斑马](https://github.com/CandiceLuo123/zebra-running)** | 一匹斑马在草原上奔跑——纯 SVG + SMIL 手绘动画，零 JavaScript、零 CSS · [在线观看](https://candiceluo123.github.io/works/zebra/) | `SVG` `SMIL` |
+| **[冬至 · 今夜最长](https://github.com/CandiceLuo123/dongzhi)** | 有灯、有饭、有歌的冬至互动页面：动画、声音与一点点仪式感 · [在线体验](https://candiceluo123.github.io/dongzhi/) | `JavaScript` `Web Audio` |
+| **[雪落平安夜](https://github.com/CandiceLuo123/merry-christmas)** | 有雪、有音乐、有一封信的纯静态互动贺卡 · [在线体验](https://candiceluo123.github.io/merry-christmas/) | `CSS` `JavaScript` |
+| **[有余 · 个人志](https://github.com/CandiceLuo123/CandiceLuo123.github.io)** | 用 Astro 与原生 CSS 亲手搭建的独立博客 · [在线访问](https://candiceluo123.github.io/) | `Astro` `CSS` |
 
-更多作品与尝试（灵渊纪、Jev 聊天决策助手、DSH 桌面宠物、数学建模技能……），都收在 [**有余 · 作品集**](https://candiceluo123.github.io/projects/) 里。
+**更多尝试**：[Jev 聊天决策助手](https://chatjevs.com/)（聊天语境理解与回复辅助）· [DSH 桌面宠物](https://www.npmjs.com/package/dsh-pet)（npm 安装的桌面宠物）· [数学建模技能](https://mms.weseeworld.cn/)（CUMCM / MCM 三阶段工作流）· 人才简历综合优选系统（AHP + CRITIC + TOPSIS，10 项指标 · FastAPI + Vue 3）
 
-<a id="writing"></a>
-
-## 04 · 最近写下 Recent Writing
+## 最近更新
 
 <!-- WRITING:START -->
 - `2026.12.20` · [开篇：给生活留一点余地](https://candiceluo123.github.io/blog/hello-youyu/) · 随笔 / 写作
@@ -72,59 +83,20 @@
 - `2026.11.26` · [在信息过载的年代，练习慢读](https://candiceluo123.github.io/blog/practice-slow-reading/) · 阅读 / 生活
 <!-- WRITING:END -->
 
-<p><a href="https://candiceluo123.github.io/blog/"><strong>全部文章</strong></a> · <a href="https://candiceluo123.github.io/rss.xml">RSS 订阅</a> · <sub>每周自动从个人志同步</sub></p>
+<p><a href="https://candiceluo123.github.io/blog/"><strong>全部文章</strong></a> · <a href="https://candiceluo123.github.io/rss.xml">RSS 订阅</a> · <a href="https://candiceluo123.github.io/projects/">作品集</a> · <sub>每周自动从个人博客同步</sub></p>
 
-## 05 · 工具箱 Toolbox
-
-**语言 · LANGUAGES**
-
-![Python](https://img.shields.io/badge/Python-F3EEE4?style=flat-square&logo=python&logoColor=1C1A17)
-![JavaScript](https://img.shields.io/badge/JavaScript-F3EEE4?style=flat-square&logo=javascript&logoColor=1C1A17)
-![TypeScript](https://img.shields.io/badge/TypeScript-F3EEE4?style=flat-square&logo=typescript&logoColor=1C1A17)
-![HTML5](https://img.shields.io/badge/HTML5-F3EEE4?style=flat-square&logo=html5&logoColor=1C1A17)
-![CSS](https://img.shields.io/badge/CSS-F3EEE4?style=flat-square&logo=css&logoColor=1C1A17)
-![Astro](https://img.shields.io/badge/Astro-F3EEE4?style=flat-square&logo=astro&logoColor=1C1A17)
-
-**工具 · TOOLS**
-
-![Git](https://img.shields.io/badge/Git-F3EEE4?style=flat-square&logo=git&logoColor=1C1A17)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-F3EEE4?style=flat-square&logo=githubactions&logoColor=1C1A17)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-F3EEE4?style=flat-square&logo=githubpages&logoColor=1C1A17)
-![Vite](https://img.shields.io/badge/Vite-F3EEE4?style=flat-square&logo=vite&logoColor=1C1A17)
-![FastAPI](https://img.shields.io/badge/FastAPI-F3EEE4?style=flat-square&logo=fastapi&logoColor=1C1A17)
-![SQLite](https://img.shields.io/badge/SQLite-F3EEE4?style=flat-square&logo=sqlite&logoColor=1C1A17)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F3EEE4?style=flat-square&logo=scikitlearn&logoColor=1C1A17)
-![pandas](https://img.shields.io/badge/pandas-F3EEE4?style=flat-square&logo=pandas&logoColor=1C1A17)
-![NumPy](https://img.shields.io/badge/NumPy-F3EEE4?style=flat-square&logo=numpy&logoColor=1C1A17)
-
-**正在探索 · EXPLORING**
-
-![AI Agent](https://img.shields.io/badge/AI%20Agent-F3EEE4?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-F3EEE4?style=flat-square)
-![GLM](https://img.shields.io/badge/GLM-F3EEE4?style=flat-square)
-
-## 06 · 数据 By the Numbers
+## 贡献图
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" alt="GitHub 数据：年度贡献、公开仓库、原创项目、最长连续天数、贡献日历与常用语言" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CandiceLuo123/CandiceLuo123/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/CandiceLuo123/CandiceLuo123/output/snake-light.svg" alt="GitHub 贡献曲线：一只吃贡献格子的贪吃蛇">
   </picture>
 </div>
-
-<p align="center"><sub>由 <a href="scripts/update_stats.py">scripts/update_stats.py</a> 每周自动更新 · 慢慢来，比较快。</sub></p>
 
 ---
 
 <div align="center">
-  <img src="assets/seal.svg" alt="余" width="64" height="64">
-  <p><strong>有余 · YOUYU</strong> —— 在代码与生活之间，留一点余地。</p>
-  <p>
-    <a href="https://candiceluo123.github.io/">个人志</a> ·
-    <a href="https://candiceluo123.github.io/projects/">作品集</a> ·
-    <a href="https://candiceluo123.github.io/rss.xml">RSS</a> ·
-    <a href="https://github.com/CandiceLuo123">GitHub</a> ·
-    <a href="mailto:2727822993@qq.com">Email</a>
-  </p>
   <p><sub>© 2026 Chen Ranluo · Keep going, keep growing.</sub></p>
+  <img src="https://komarev.com/ghpvc/?username=CandiceLuo123&style=flat-square&color=2563EB&label=Profile%20Views" alt="Profile Views">
 </div>

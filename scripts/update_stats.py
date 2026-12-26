@@ -4,9 +4,9 @@
 What it does
 ------------
 1. Reads public data for the profile owner (repositories, original works,
-   language breakdown, the public contribution calendar and the blog RSS feed).
+   language breakdown, stars, the public contribution calendar and the blog RSS feed).
 2. Re-renders ``assets/stats-light.svg`` and ``assets/stats-dark.svg``.
-3. Refreshes the "最近写下" list in ``README.md`` (between the WRITING markers).
+3. Refreshes the "最近更新" list in ``README.md`` (between the WRITING markers).
 
 Only the Python standard library is required. Set ``GITHUB_TOKEN`` to raise the
 GitHub API rate limit (the workflow does this automatically).
@@ -45,36 +45,40 @@ MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", 
 
 PALETTES = {
     "light": dict(
-        paper="#f3eee4",
-        paper_deep="#e8e0d1",
-        ink="#1c1a17",
-        ink_soft="#423c34",
-        muted="#756d61",
-        faint="#a1988a",
-        line="#1c1a1724",
-        border="#1c1a1740",
-        accent="#d9572b",
-        dot="#1c1a17",
-        dot_op=".10",
-        levels=["#e8e0d1", "#f2c4ae", "#e9966f", "#dd6a3e", "#b9421d"],
-        bars=["#d9572b", "#223f35", "#dfa64a", "#5b8f7c", "#e2a184"],
-        track="#e8e0d1",
+        bg_top="#ffffff",
+        bg_bottom="#f8fafc",
+        border="#e2e8f0",
+        ink="#0f172a",
+        ink_soft="#334155",
+        muted="#64748b",
+        faint="#94a3b8",
+        line="#0f172a18",
+        dot="#0f172a",
+        dot_op=".06",
+        glow="#2563eb",
+        glow_op=".07",
+        accent="#2563eb",
+        levels=["#e2e8f0", "#bfdbfe", "#93c5fd", "#60a5fa", "#2563eb"],
+        bars=["#2563eb", "#f59e0b", "#0d9488", "#6366f1", "#64748b"],
+        track="#e2e8f0",
     ),
     "dark": dict(
-        paper="#141412",
-        paper_deep="#22201c",
-        ink="#efe8da",
-        ink_soft="#d2cabc",
-        muted="#9c9383",
-        faint="#6f685d",
-        line="#efe8da24",
-        border="#efe8da40",
-        accent="#e2673c",
-        dot="#efe8da",
-        dot_op=".08",
-        levels=["#24211d", "#4b2c20", "#7d3c25", "#d9572b", "#f08a5d"],
-        bars=["#e2673c", "#7fb39a", "#e3ad58", "#d98b6a", "#a99f90"],
-        track="#24211d",
+        bg_top="#0f172a",
+        bg_bottom="#0b1220",
+        border="#1e293b",
+        ink="#f1f5f9",
+        ink_soft="#cbd5e1",
+        muted="#94a3b8",
+        faint="#64748b",
+        line="#e2e8f01c",
+        dot="#e2e8f0",
+        dot_op=".05",
+        glow="#3b82f6",
+        glow_op=".12",
+        accent="#60a5fa",
+        levels=["#1e293b", "#1e3a8a", "#1d4ed8", "#3b82f6", "#93c5fd"],
+        bars=["#60a5fa", "#fbbf24", "#2dd4bf", "#818cf8", "#94a3b8"],
+        track="#1e293b",
     ),
 }
 
@@ -259,21 +263,19 @@ def render_stats(data: dict, variant: str) -> str:
 
     css = fonts_css() + f"""
 .mono{{font-family:'JetBrains Mono',ui-monospace,monospace}}
-.serif{{font-family:'Noto Serif SC',serif}}
-.num{{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:66px;letter-spacing:-.01em}}
-.unit{{font-family:'Noto Serif SC',serif;font-weight:700;font-size:19px;fill:{c['muted']}}}
-.kicker{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:600;font-size:12px;letter-spacing:.22em;fill:{c['accent']}}}
-.kicker-cn{{font-family:'Noto Serif SC',serif;font-weight:700;font-size:14px;letter-spacing:.08em;fill:{c['accent']}}}
-.stamp{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;font-size:10.5px;letter-spacing:.18em;fill:{c['muted']}}}
-.stat-cn{{font-family:'Noto Serif SC',serif;font-weight:700;font-size:15px;letter-spacing:.03em;fill:{c['ink_soft']}}}
+.num{{font-family:'Space Grotesk',Georgia,sans-serif;font-weight:700;font-size:66px;letter-spacing:-.025em}}
+.kicker{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:600;font-size:12.5px;letter-spacing:.2em;fill:{c['accent']}}}
+.kicker-cn{{font-family:'Noto Sans SC',sans-serif;font-weight:700;font-size:15px;letter-spacing:.06em;fill:{c['accent']}}}
+.stamp{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;font-size:10.5px;letter-spacing:.16em;fill:{c['muted']}}}
+.stat-cn{{font-family:'Noto Sans SC',sans-serif;font-weight:700;font-size:15.5px;letter-spacing:.03em;fill:{c['ink_soft']}}}
 .stat-en{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:600;font-size:10px;letter-spacing:.14em;fill:{c['muted']}}}
-.sec-cn{{font-family:'Noto Serif SC',serif;font-weight:700;font-size:15.5px;letter-spacing:.04em;fill:{c['ink']}}}
+.sec-cn{{font-family:'Noto Sans SC',sans-serif;font-weight:700;font-size:16px;letter-spacing:.03em;fill:{c['ink']}}}
 .sec-en{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:600;font-size:10px;letter-spacing:.16em;fill:{c['muted']}}}
 .month{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;font-size:9.5px;letter-spacing:.08em;fill:{c['muted']}}}
-.wd{{font-family:'Noto Serif SC',serif;font-weight:500;font-size:10px;fill:{c['muted']}}}
-.note{{font-family:'Noto Serif SC',serif;font-weight:500;font-size:11.5px;letter-spacing:.05em;fill:{c['muted']}}}
-.legend{{font-family:'Noto Serif SC',serif;font-weight:500;font-size:10px;fill:{c['muted']}}}
-.lang{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:600;font-size:11.5px;letter-spacing:.07em;fill:{c['ink_soft']}}}
+.wd{{font-family:'Noto Sans SC',sans-serif;font-weight:500;font-size:10px;fill:{c['muted']}}}
+.note{{font-family:'Noto Sans SC',sans-serif;font-weight:500;font-size:11.5px;letter-spacing:.04em;fill:{c['muted']}}}
+.legend{{font-family:'Noto Sans SC',sans-serif;font-weight:500;font-size:10px;fill:{c['muted']}}}
+.lang{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:600;font-size:11.5px;letter-spacing:.05em;fill:{c['ink_soft']}}}
 .pct{{font-family:'JetBrains Mono',ui-monospace,monospace;font-weight:500;font-size:10.5px;fill:{c['muted']}}}
 """
 
@@ -282,27 +284,26 @@ def render_stats(data: dict, variant: str) -> str:
     # --- header -----------------------------------------------------------
     parts.append(f'<circle cx="65" cy="51" r="4.5" fill="{c["accent"]}"/>')
     parts.append(
-        f'<text x="80" y="56" class="kicker">BY THE NUMBERS<tspan class="kicker-cn" dx="8">· 数据</tspan></text>'
+        f'<text x="80" y="56" class="kicker">GITHUB STATS<tspan class="kicker-cn" dx="8">· 数据概览</tspan></text>'
     )
     parts.append(f'<text x="1136" y="56" class="stamp" text-anchor="end">UPDATED {data["updated"]}</text>')
     parts.append(f'<line x1="60" y1="77" x2="1140" y2="77" stroke="{c["line"]}" stroke-width="1.2"/>')
 
     # --- big numbers ------------------------------------------------------
     stats = [
-        ("年度贡献", "CONTRIBUTIONS", data["total"], "", c["accent"]),
-        ("公开仓库", "PUBLIC REPOS", data["public_repos"], "", c["ink"]),
-        ("原创项目", "ORIGINAL WORKS", data["original_repos"], "", c["ink"]),
-        ("最长连续", "LONGEST STREAK", data["longest_streak"], "天", c["ink"]),
+        ("年度贡献", "CONTRIBUTIONS", data["total"], c["accent"]),
+        ("公开仓库", "PUBLIC REPOS", data["public_repos"], c["ink"]),
+        ("原创项目", "ORIGINAL PROJECTS", data["original_repos"], c["ink"]),
+        ("获得 Star", "TOTAL STARS", data["stars"], c["ink"]),
     ]
-    for i, (cn, en, value, unit, color) in enumerate(stats):
+    for i, (cn, en, value, color) in enumerate(stats):
         x = 60 + i * 270
         if i:
             parts.append(
                 f'<line x1="{60 + i * 270 - 34}" y1="110" x2="{60 + i * 270 - 34}" y2="196" '
                 f'stroke="{c["line"]}" stroke-width="1.3" stroke-dasharray="2 5" stroke-linecap="round"/>'
             )
-        unit_svg = f'<tspan class="unit" dx="8">{unit}</tspan>' if unit else ""
-        parts.append(f'<text x="{x}" y="166" class="num" fill="{color}">{esc(value)}{unit_svg}</text>')
+        parts.append(f'<text x="{x}" y="166" class="num" fill="{color}">{esc(value)}</text>')
         parts.append(
             f'<text x="{x}" y="201"><tspan class="stat-cn">{cn}</tspan>'
             f'<tspan class="stat-en" dx="10">{en}</tspan></text>'
@@ -334,7 +335,7 @@ def render_stats(data: dict, variant: str) -> str:
 
     # note + legend
     ly = 411
-    parts.append(f'<text x="60" y="{ly}" class="note">慢慢来，比较快。</text>')
+    parts.append(f'<text x="60" y="{ly}" class="note">最近 12 个月</text>')
     sq, sq_gap = 9, 3
     sq_total = 5 * sq + 4 * sq_gap
     legend_start = grid_right - 10 - 6 - sq_total - 6 - 10
@@ -345,7 +346,7 @@ def render_stats(data: dict, variant: str) -> str:
     parts.append(f'<text x="{legend_start + 10 + 6 + sq_total + 6}" y="{ly}" class="legend">多</text>')
 
     # --- languages --------------------------------------------------------
-    parts.append(f'<text x="{lx0}" y="259" class="sec-cn">常用语言<tspan class="sec-en" dx="10">LANGUAGES</tspan></text>')
+    parts.append(f'<text x="{lx0}" y="259" class="sec-cn">常用语言<tspan class="sec-en" dx="10">TOP LANGUAGES</tspan></text>')
     for i, lang in enumerate(data["langs"][:5]):
         y = 288 + i * 30
         pct = lang["pct"]
@@ -354,28 +355,32 @@ def render_stats(data: dict, variant: str) -> str:
         parts.append(f'<text x="{lx1}" y="{y}" class="pct" text-anchor="end">{pct}%</text>')
         parts.append(f'<rect x="{lx0}" y="{y + 6}" width="{lw}" height="6" rx="3" fill="{c["track"]}"/>')
         parts.append(f'<rect x="{lx0}" y="{y + 6}" width="{bar_w}" height="6" rx="3" fill="{c["bars"][i % len(c["bars"])]}"/>')
-    parts.append(f'<text x="{lx0}" y="443" class="note">基于原创仓库的代码量</text>')
+    parts.append(f'<text x="{lx0}" y="443" class="note">按原创仓库代码量统计</text>')
 
     body = "\n".join(parts)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="GitHub 数据：{data['total']} 次年度贡献，{data['public_repos']} 个公开仓库，{data['original_repos']} 个原创项目，最长连续 {data['longest_streak']} 天。">
-<title>BY THE NUMBERS · {USER}</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="GitHub 数据：{data['total']} 次年度贡献，{data['public_repos']} 个公开仓库，{data['original_repos']} 个原创项目，获得 {data['stars']} 个 Star。">
+<title>GITHUB STATS · {USER}</title>
 <defs>
   <style><![CDATA[{css}]]></style>
+  <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+    <stop offset="0" stop-color="{c['bg_top']}"/>
+    <stop offset="1" stop-color="{c['bg_bottom']}"/>
+  </linearGradient>
   <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
     <circle cx="11" cy="11" r="1.05" fill="{c['dot']}" fill-opacity="{c['dot_op']}"/>
   </pattern>
   <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-    <stop offset="0" stop-color="{c['accent']}" stop-opacity=".16"/>
-    <stop offset="1" stop-color="{c['accent']}" stop-opacity="0"/>
+    <stop offset="0" stop-color="{c['glow']}" stop-opacity="{c['glow_op']}"/>
+    <stop offset="1" stop-color="{c['glow']}" stop-opacity="0"/>
   </radialGradient>
-  <clipPath id="card"><rect x="0" y="0" width="1200" height="480" rx="30"/></clipPath>
+  <clipPath id="card"><rect x="0" y="0" width="1200" height="480" rx="28"/></clipPath>
 </defs>
 <g clip-path="url(#card)">
-  <rect x="0" y="0" width="1200" height="480" fill="{c['paper']}"/>
+  <rect x="0" y="0" width="1200" height="480" fill="url(#bg)"/>
   <rect x="0" y="0" width="1200" height="480" fill="url(#dots)"/>
   <ellipse cx="150" cy="10" rx="460" ry="300" fill="url(#glow)"/>
 </g>
-<rect x="0.75" y="0.75" width="1198.5" height="478.5" rx="29.25" fill="none" stroke="{c['border']}" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="1198.5" height="478.5" rx="27.25" fill="none" stroke="{c['border']}" stroke-width="1.5"/>
 {body}
 </svg>
 """
@@ -449,6 +454,7 @@ def main() -> int:
         total=total_contrib,
         public_repos=len(repos),
         original_repos=len(originals),
+        stars=sum(int(r.get("stargazers_count") or 0) for r in originals),
         longest_streak=longest,
         langs=langs,
         grid=grid,

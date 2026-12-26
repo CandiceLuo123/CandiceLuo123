@@ -13,16 +13,14 @@ import svgkit
 OUT = svgkit.REPO / "scripts" / "fonts"
 OUT.mkdir(parents=True, exist_ok=True)
 
-MASK_LATIN = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 ·—.,:+/%()&@#-–'’"
-CJK_700 = "数据年度贡献公开仓库原创项目最长连续天日历常用语言"
-CJK_500 = "一三五少多基于原创仓库的代码量慢慢来，比较快。"
-DIGITS = "0123456789.,%+ "
+MASK_LATIN = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 ·—.,:+/%()&@#-–'’"
+CJK = "数据概览年度贡献公开仓库原创项目获得日历一三五少多最近个月常用语言按代码量统计"
+DIGITS = "0123456789"
 
 SPECS = [
-    ("fraunces", "Fraunces:opsz,wght@9..144,300..900", DIGITS),
+    ("space-grotesk", "Space Grotesk:wght@300..700", DIGITS),
     ("jetbrains-mono", "JetBrains Mono:wght@100..800", MASK_LATIN),
-    ("noto-serif-sc-700", "Noto Serif SC:wght@700", CJK_700),
-    ("noto-serif-sc-500", "Noto Serif SC:wght@500", CJK_500),
+    ("noto-sans-sc", "Noto Sans SC:wght@100..900", CJK),
 ]
 
 
