@@ -86,8 +86,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CandiceLuo123/CandiceLuo123/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/CandiceLuo123/CandiceLuo123/output/snake-light.svg" alt="GitHub 贡献曲线：一只吃贡献格子的贪吃蛇">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CandiceLuo123/CandiceLuo123/output/snake-dark.svg?theme=warm">
+    <img src="https://raw.githubusercontent.com/CandiceLuo123/CandiceLuo123/output/snake-light.svg?theme=warm" alt="GitHub 贡献曲线：一只吃贡献格子的贪吃蛇">
   </picture>
 </div>
 
