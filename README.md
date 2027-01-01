@@ -41,12 +41,12 @@ I like turning ideas into things you can click, play, and use — and writing do
 ### Recent Writing
 
 <!-- WRITING:START -->
+- <samp>2027-01-01</samp> — [恒大地产破产：一份拖了很久的账单](https://candiceluo123.github.io/blog/evergrande-the-final-ledger/)
+- <samp>2027-01-01</samp> — [今年跨年夜，很多城市没有搭台子](https://candiceluo123.github.io/blog/no-stage-on-new-years-eve/)
+- <samp>2026-12-31</samp> — [借来的版式，自己的纸](https://candiceluo123.github.io/blog/borrowed-layout-own-paper/)
+- <samp>2026-12-31</samp> — [一句“毒药”，九年以后](https://candiceluo123.github.io/blog/one-word-nine-years/)
+- <samp>2026-12-30</samp> — [华山不欠债，欠债的是华山旅游](https://candiceluo123.github.io/blog/mount-hua-company-debt/)
 - <samp>2026-12-20</samp> — [开篇：给生活留一点余地](https://candiceluo123.github.io/blog/hello-youyu/)
-- <samp>2026-12-12</samp> — [留白不是空：界面呼吸感的五个练习](https://candiceluo123.github.io/blog/whitespace-in-interface/)
-- <samp>2026-12-05</samp> — [用 Astro 搭一座安静的房子](https://candiceluo123.github.io/blog/astro-quiet-house/)
-- <samp>2026-11-26</samp> — [在信息过载的年代，练习慢读](https://candiceluo123.github.io/blog/practice-slow-reading/)
-- <samp>2026-11-15</samp> — [少做一点，做好一点：我的年度减法清单](https://candiceluo123.github.io/blog/less-but-better/)
-- <samp>2026-11-02</samp> — [一个让你愿意写下去的写作系统](https://candiceluo123.github.io/blog/a-writing-system/)
 
 <p align="center">
   <a href="https://candiceluo123.github.io/blog/"><img src="https://img.shields.io/badge/All_posts-%E2%86%92-D9572B?style=flat-square&logo=readme&logoColor=white" alt="All posts →"></a>
