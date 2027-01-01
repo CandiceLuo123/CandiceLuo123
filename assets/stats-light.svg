@@ -39,7 +39,7 @@
 <rect x="0.75" y="0.75" width="1198.5" height="478.5" rx="27.25" fill="none" stroke="#1c1a1740" stroke-width="1.5"/>
 <circle cx="65" cy="51" r="4.5" fill="#d9572b"/>
 <text x="80" y="56" class="kicker">GITHUB STATS<tspan class="kicker-cn" dx="8">· 数据概览</tspan></text>
-<text x="1136" y="56" class="stamp" text-anchor="end">UPDATED 2026.12.31</text>
+<text x="1136" y="56" class="stamp" text-anchor="end">UPDATED 2027.01.01</text>
 <line x1="60" y1="77" x2="1140" y2="77" stroke="#1c1a1724" stroke-width="1.2"/>
 <text x="60" y="166" class="num" fill="#d9572b">153</text>
 <text x="60" y="201"><tspan class="stat-cn">年度贡献</tspan><tspan class="stat-en" dx="10">CONTRIBUTIONS</tspan></text>
@@ -66,6 +66,7 @@
 <text x="600" y="286" class="month">OCT</text>
 <text x="665" y="286" class="month">NOV</text>
 <text x="717" y="286" class="month">DEC</text>
+<text x="769" y="286" class="month">JAN</text>
 <text x="82" y="317.4" class="wd" text-anchor="end">一</text>
 <text x="82" y="343.4" class="wd" text-anchor="end">三</text>
 <text x="82" y="369.4" class="wd" text-anchor="end">五</text>
@@ -438,6 +439,7 @@
 <rect x="768" y="322" width="10" height="10" rx="2.6" fill="#e9966f"/>
 <rect x="768" y="335" width="10" height="10" rx="2.6" fill="#f2c4ae"/>
 <rect x="768" y="348" width="10" height="10" rx="2.6" fill="#f2c4ae"/>
+<rect x="768" y="361" width="10" height="10" rx="2.6" fill="#e8e0d1"/>
 <text x="60" y="411" class="note">最近 12 个月</text>
 <text x="689" y="411" class="legend">少</text>
 <rect x="705" y="402" width="9" height="9" rx="2.4" fill="#e8e0d1"/>
