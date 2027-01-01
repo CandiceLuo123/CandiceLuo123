@@ -2,7 +2,7 @@
 
 I like turning ideas into things you can click, play, and use — and writing down what I learn along the way. Keep going, keep growing.
 
-<p align="left">
+<p align="center">
   <a href="https://candiceluo123.github.io/"><img src="https://img.shields.io/badge/Blog-candiceluo123.github.io-D9572B?style=flat-square&logo=astro&logoColor=white" alt="Blog"></a>
   <a href="mailto:2727822993@qq.com"><img src="https://img.shields.io/badge/Email-2727822993@qq.com-223F35?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/CandiceLuo123"><img src="https://img.shields.io/badge/GitHub-CandiceLuo123-1C1A17?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
@@ -48,7 +48,11 @@ I like turning ideas into things you can click, play, and use — and writing do
 - <samp>2026-11-15</samp> — [少做一点，做好一点：我的年度减法清单](https://candiceluo123.github.io/blog/less-but-better/)
 - <samp>2026-11-02</samp> — [一个让你愿意写下去的写作系统](https://candiceluo123.github.io/blog/a-writing-system/)
 
-<samp><a href="https://candiceluo123.github.io/blog/">All posts →</a> · <a href="https://candiceluo123.github.io/">Home</a> · <a href="https://candiceluo123.github.io/rss.xml">RSS</a></samp>
+<p align="center">
+  <a href="https://candiceluo123.github.io/blog/"><img src="https://img.shields.io/badge/All_posts-%E2%86%92-D9572B?style=flat-square&logo=readme&logoColor=white" alt="All posts →"></a>
+  <a href="https://candiceluo123.github.io/"><img src="https://img.shields.io/badge/Home-%E6%9C%89%E4%BD%99-D9572B?style=flat-square&logo=astro&logoColor=white" alt="Home"></a>
+  <a href="https://candiceluo123.github.io/rss.xml"><img src="https://img.shields.io/badge/RSS-%E8%AE%A2%E9%98%85-DFA64A?style=flat-square&logo=rss&logoColor=white" alt="RSS"></a>
+</p>
 <!-- WRITING:END -->
 
 ### Contribution Graph
@@ -64,5 +68,15 @@ I like turning ideas into things you can click, play, and use — and writing do
 
 ### Elsewhere & Contact
 
-- **Reach me** — [2727822993@qq.com](mailto:2727822993@qq.com) · GitHub [@CandiceLuo123](https://github.com/CandiceLuo123)
-- **Blog** — [有余 · 个人志](https://candiceluo123.github.io/) · [关于](https://candiceluo123.github.io/about/) · [全部文章](https://candiceluo123.github.io/blog/) · [作品](https://candiceluo123.github.io/projects/) · [RSS](https://candiceluo123.github.io/rss.xml)
+<p align="center">
+  <a href="mailto:2727822993@qq.com"><img src="https://img.shields.io/badge/Email-2727822993@qq.com-223F35?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/CandiceLuo123"><img src="https://img.shields.io/badge/GitHub-CandiceLuo123-1C1A17?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+<p align="center">
+  <a href="https://candiceluo123.github.io/"><img src="https://img.shields.io/badge/Blog-%E6%9C%89%E4%BD%99%C2%B7%E4%B8%AA%E4%BA%BA%E5%BF%97-D9572B?style=flat-square&logo=astro&logoColor=white" alt="Blog · 有余 · 个人志"></a>
+  <a href="https://candiceluo123.github.io/about/"><img src="https://img.shields.io/badge/About-%E5%85%B3%E4%BA%8E-DFA64A?style=flat-square&logo=aboutdotme&logoColor=white" alt="About"></a>
+  <a href="https://candiceluo123.github.io/projects/"><img src="https://img.shields.io/badge/Projects-%E4%BD%9C%E5%93%81-223F35?style=flat-square&logo=gitbook&logoColor=white" alt="Projects"></a>
+  <a href="https://candiceluo123.github.io/blog/"><img src="https://img.shields.io/badge/Writing-%E5%85%A8%E9%83%A8%E6%96%87%E7%AB%A0-5B8F7C?style=flat-square&logo=readme&logoColor=white" alt="Writing"></a>
+  <a href="https://candiceluo123.github.io/rss.xml"><img src="https://img.shields.io/badge/RSS-%E8%AE%A2%E9%98%85-DFA64A?style=flat-square&logo=rss&logoColor=white" alt="RSS"></a>
+</p>

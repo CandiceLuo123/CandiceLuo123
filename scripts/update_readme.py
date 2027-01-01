@@ -480,11 +480,17 @@ def build_writing_markdown(items: list[dict[str, str]]) -> str:
         date_prefix = f"<samp>{post['date']}</samp> — " if post["date"] else ""
         lines.append(f"- {date_prefix}[{post['title']}]({post['link']})")
     lines.append("")
+    lines.append('<p align="center">')
     lines.append(
-        f'<samp><a href="{BLOG_URL}">All posts →</a> · '
-        f'<a href="{SITE_URL}">Home</a> · '
-        f'<a href="{FEED_URL}">RSS</a></samp>'
+        f'  <a href="{BLOG_URL}"><img src="https://img.shields.io/badge/All_posts-%E2%86%92-D9572B?style=flat-square&logo=readme&logoColor=white" alt="All posts →"></a>'
     )
+    lines.append(
+        f'  <a href="{SITE_URL}"><img src="https://img.shields.io/badge/Home-%E6%9C%89%E4%BD%99-D9572B?style=flat-square&logo=astro&logoColor=white" alt="Home"></a>'
+    )
+    lines.append(
+        f'  <a href="{FEED_URL}"><img src="https://img.shields.io/badge/RSS-%E8%AE%A2%E9%98%85-DFA64A?style=flat-square&logo=rss&logoColor=white" alt="RSS"></a>'
+    )
+    lines.append("</p>")
     return "\n".join(lines)
 
 
