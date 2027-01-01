@@ -1,15 +1,11 @@
 ### Hi, I'm CandiceLuo 🌿
 
-Turning ideas into working products. Focused on AI agents, RAG & backend engineering. Keep going, keep growing.
+I like turning ideas into things you can click, play, and use — and writing down what I learn along the way. Keep going, keep growing.
 
 <p align="left">
-  <samp>
-    <a href="https://candiceluo123.github.io/">blog</a> ·
-    <a href="https://candiceluo123.github.io/about/">about</a> ·
-    <a href="https://candiceluo123.github.io/projects/">projects</a> ·
-    <a href="https://candiceluo123.github.io/rss.xml">rss</a> ·
-    <a href="mailto:2727822993@qq.com">2727822993@qq.com</a>
-  </samp>
+  <a href="https://candiceluo123.github.io/"><img src="https://img.shields.io/badge/Blog-candiceluo123.github.io-D9572B?style=flat-square&logo=astro&logoColor=white" alt="Blog"></a>
+  <a href="mailto:2727822993@qq.com"><img src="https://img.shields.io/badge/Email-2727822993@qq.com-223F35?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/CandiceLuo123"><img src="https://img.shields.io/badge/GitHub-CandiceLuo123-1C1A17?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 <p align="left">
@@ -69,4 +65,4 @@ Turning ideas into working products. Focused on AI agents, RAG & backend enginee
 ### Elsewhere & Contact
 
 - **Reach me** — [2727822993@qq.com](mailto:2727822993@qq.com) · GitHub [@CandiceLuo123](https://github.com/CandiceLuo123)
-- **Blog** — [有余 · 个人志](https://candiceluo123.github.io/) · [全部文章](https://candiceluo123.github.io/blog/) · [作品](https://candiceluo123.github.io/projects/) · [RSS](https://candiceluo123.github.io/rss.xml)
+- **Blog** — [有余 · 个人志](https://candiceluo123.github.io/) · [关于](https://candiceluo123.github.io/about/) · [全部文章](https://candiceluo123.github.io/blog/) · [作品](https://candiceluo123.github.io/projects/) · [RSS](https://candiceluo123.github.io/rss.xml)
