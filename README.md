@@ -21,9 +21,9 @@ Turning ideas into working products. Focused on AI agents, RAG & backend enginee
     </picture>
   </a>&nbsp;&nbsp;<a href="https://github.com/CandiceLuo123?tab=repositories">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=CandiceLuo123&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&hide=html,jupyter%20notebook,css&border_radius=12&bg_color=1B1A17&border_color=3A352C&title_color=E2673C&text_color=D2CABC" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=CandiceLuo123&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&hide=html,jupyter%20notebook,css&border_radius=12&bg_color=FBF8F3&border_color=E6DACB&title_color=D9572B&text_color=423C34" />
-      <img height="172" align="center" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=CandiceLuo123&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&hide=html,jupyter%20notebook,css&border_radius=12&bg_color=FBF8F3&border_color=E6DACB&title_color=D9572B&text_color=423C34" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=CandiceLuo123&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&hide=html%2Cjupyter%20notebook%2Ccss&border_radius=12&bg_color=1B1A17&border_color=3A352C&title_color=E2673C&text_color=D2CABC" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=CandiceLuo123&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&hide=html%2Cjupyter%20notebook%2Ccss&border_radius=12&bg_color=FBF8F3&border_color=E6DACB&title_color=D9572B&text_color=423C34" />
+      <img height="172" align="center" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=CandiceLuo123&layout=compact&langs_count=8&card_width=350&size_weight=0.5&count_weight=0.5&hide=html%2Cjupyter%20notebook%2Ccss&border_radius=12&bg_color=FBF8F3&border_color=E6DACB&title_color=D9572B&text_color=423C34" />
     </picture>
   </a>
 </p>
