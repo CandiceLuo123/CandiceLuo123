@@ -20,17 +20,12 @@
 
 ## 技术栈
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,astro,fastapi,sqlite,sklearn,pandas,numpy,git,githubactions,vite,linux,nodejs&perline=8" alt="Python · TypeScript · JavaScript · HTML · CSS · Astro · FastAPI · SQLite · scikit-learn · pandas · NumPy · Git · GitHub Actions · Vite · Linux · Node.js">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Agent-D9572B?style=flat-square" alt="AI Agent">
-  <img src="https://img.shields.io/badge/Multi--Agent-223F35?style=flat-square" alt="Multi-Agent">
-  <img src="https://img.shields.io/badge/RAG-DFA64A?style=flat-square" alt="RAG">
-  <img src="https://img.shields.io/badge/LLM-5B8F7C?style=flat-square" alt="LLM">
-  <img src="https://img.shields.io/badge/GLM-756D61?style=flat-square" alt="GLM">
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+    <img src="assets/toolbox-light.svg" alt="技术栈：Python、TypeScript、JavaScript、HTML、CSS、Astro；FastAPI、SQLite、scikit-learn、pandas、NumPy、Node.js；Git、GitHub Actions、Vite、Linux、AI Agent、Multi-Agent、RAG、LLM、GLM" width="100%">
+  </picture>
+</div>
 
 ## GitHub 数据
 
@@ -39,14 +34,13 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
     <img src="assets/stats-light.svg" alt="GitHub 数据：年度贡献、公开仓库、原创项目、获得 Star、贡献日历与常用语言" width="100%">
   </picture>
-  <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=CandiceLuo123&locale=zh&background=1B1A17&border=3A352C&stroke=3A352C&ring=E2673C&fire=DFA64A&currStreakNum=EFE8DA&sideNums=EFE8DA&currStreakLabel=F08A5D&sideLabels=D2CABC&dates=9C9383">
-    <img src="https://streak-stats.demolab.com?user=CandiceLuo123&locale=zh&background=FBF8F3&border=D9CFBF&stroke=D9CFBF&ring=D9572B&fire=DFA64A&currStreakNum=1C1A17&sideNums=1C1A17&currStreakLabel=D9572B&sideLabels=423C34&dates=756D61" alt="GitHub 连续贡献记录">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg">
+    <img src="assets/rhythm-light.svg" alt="贡献节奏：当前连续、最长连续与活跃天数，以及最近 12 个月的月度贡献柱状图" width="100%">
   </picture>
 </div>
 
-<p align="center"><sub>数据每周由 <a href="https://github.com/CandiceLuo123/CandiceLuo123/blob/main/.github/workflows/profile.yml">GitHub Actions</a> 自动刷新</sub></p>
+<p align="center"><sub>数据每天由 <a href="https://github.com/CandiceLuo123/CandiceLuo123/blob/main/.github/workflows/profile.yml">GitHub Actions</a> 自动刷新</sub></p>
 
 ## 精选项目
 
@@ -62,6 +56,17 @@
 
 **更多尝试**：[Jev 聊天决策助手](https://chatjevs.com/)（聊天语境理解与回复辅助）· [DSH 桌面宠物](https://www.npmjs.com/package/dsh-pet)（npm 安装的桌面宠物）· [数学建模技能](https://mms.weseeworld.cn/)（CUMCM / MCM 三阶段工作流）· 人才简历综合优选系统（AHP + CRITIC + TOPSIS，10 项指标 · FastAPI + Vue 3）
 
+## 开源足迹
+
+除了自己的小项目，也在给开源社区搭把手。这是最近 12 个月合并的 PR：
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
+    <img src="assets/contrib-light.svg" alt="开源足迹：最近 12 个月在开源项目中合并的 Pull Request" width="100%">
+  </picture>
+</div>
+
 ## 最近更新
 
 <!-- WRITING:START -->
@@ -71,7 +76,7 @@
 - `2026.11.26` · [在信息过载的年代，练习慢读](https://candiceluo123.github.io/blog/practice-slow-reading/) · 阅读 / 生活
 <!-- WRITING:END -->
 
-<p><a href="https://candiceluo123.github.io/blog/"><strong>全部文章</strong></a> · <a href="https://candiceluo123.github.io/rss.xml">RSS 订阅</a> · <a href="https://candiceluo123.github.io/projects/">作品集</a> · <sub>每周自动从个人博客同步</sub></p>
+<p><a href="https://candiceluo123.github.io/blog/"><strong>全部文章</strong></a> · <a href="https://candiceluo123.github.io/rss.xml">RSS 订阅</a> · <a href="https://candiceluo123.github.io/projects/">作品集</a> · <sub>每天自动从个人博客同步</sub></p>
 
 ## 贡献图
 
@@ -85,6 +90,6 @@
 ---
 
 <div align="center">
-  <p><sub>© 2026 CandiceLuo · Keep going, keep growing.</sub></p>
+  <p><sub>© 2027 CandiceLuo · Keep going, keep growing.</sub></p>
   <img src="https://komarev.com/ghpvc/?username=CandiceLuo123&style=flat-square&color=D9572B&label=Profile%20Views" alt="Profile Views">
 </div>

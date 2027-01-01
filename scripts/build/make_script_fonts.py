@@ -14,7 +14,10 @@ OUT = svgkit.REPO / "scripts" / "fonts"
 OUT.mkdir(parents=True, exist_ok=True)
 
 MASK_LATIN = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 ·—.,:+/%()&@#-–'’"
-CJK = "数据概览年度贡献公开仓库原创项目获得日历一三五少多最近个月常用语言按代码量统计"
+CJK = (
+    "数据概览年度贡献公开仓库原创项目获得日历一三五少多最近个月常用语言按代码量统计"
+    "节奏当前连续最长活跃天度慢慢来比较快，。开源足迹"
+)
 DIGITS = "0123456789"
 
 SPECS = [
